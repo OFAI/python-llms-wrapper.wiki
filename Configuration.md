@@ -45,3 +45,20 @@ The following parameters are known and supported in the `llms` and/or `providers
 * `api_url`: the base URL to use for the model, e.g. for an ollama server. The URL may contain placeholders which will get replaced with
    the model name (`${model}`), or the user and password for basic authentication (`${user}`, `${password}`), e.g.
    `http://${user}:${password}@localhost:11434`
+* `user`, `password`: the user and password to use for basic authentication, this requires `api_url` to also be specified with the 
+   corresponding placeholders
+* `alias` (`llms` section only): an alias name for the model which will have to be used in the API. If no `alias` is specified, the name
+   specified for `llm` is used. 
+
+All other settings are passed as is to the model invocation function. Different providers or APIs may support different parameters, but 
+most will support `temperature`, `max_tokens` and `top_p` 
+
+IMPORTANT: the raw configuration as shown in the example above needs to get processed by the function `llms_wrapper.config.update_llm_config` 
+in order to perform all the necessary substitutions!
+
+## Configuration files
+
+The configuration as described above can be created programmatically or read in from some config file. 
+The function `llms_wrapper.config.read_config_file`  allows reading the configuration from files in any of the following 
+formats: json, hsjson, yaml, toml. By default, reading the configuration that way will also perform the necessary substitutions by
+automatically invoking `llms_wrapper.config.update_llm_config` 
