@@ -2,5 +2,5 @@
 
 * [[Installation]]
 * [[Quick start]]
-* [[Configuration files]]
+* [[Configuration]]
 * [[Usage]]
