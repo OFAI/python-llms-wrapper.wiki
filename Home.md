@@ -3,4 +3,5 @@
 * [[Installation]]
 * [[Quick start]]
 * [[Configuration]]
+* [[Test script]]
 * [[Usage]]
