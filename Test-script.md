@@ -33,3 +33,11 @@ options:
   --logfile LOGFILE, -f LOGFILE
                         Log file
 ```
+
+In order to run a quick test without creating a config file, it is possible to 
+just specify the name of the model(s) with the `-llms` parameter and set the corresponding API 
+key via the standard environment variable, e.g.
+
+```
+export GROQ_API_KEY=${MY_SPECIAL_GROQ_API_KEY} llms_wrapper_test --llms  groq/llama3-70b-8192
+```
