@@ -49,6 +49,7 @@ The following parameters are known and supported in the `llms` and/or `providers
    corresponding placeholders
 * `alias` (`llms` section only): an alias name for the model which will have to be used in the API. If no `alias` is specified, the name
    specified for `llm` is used. 
+* `num_retries`: if present, can specify the number of retries to perform if an error occurs before giving up
 
 All other settings are passed as is to the model invocation function. Different providers or APIs may support different parameters, but 
 most will support `temperature`, `max_tokens` and `top_p` 
@@ -62,3 +63,4 @@ The configuration as described above can be created programmatically or read in 
 The function `llms_wrapper.config.read_config_file`  allows reading the configuration from files in any of the following 
 formats: json, hsjson, yaml, toml. By default, reading the configuration that way will also perform the necessary substitutions by
 automatically invoking `llms_wrapper.config.update_llm_config` 
+
