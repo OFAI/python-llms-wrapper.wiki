@@ -50,6 +50,7 @@ The following parameters are known and supported in the `llms` and/or `providers
 * `alias` (`llms` section only): an alias name for the model which will have to be used in the API. If no `alias` is specified, the name
    specified for `llm` is used. 
 * `num_retries`: if present, can specify the number of retries to perform if an error occurs before giving up
+* `timeout`: if present, raise timeout error after that many seconds
 
 All other settings are passed as is to the model invocation function. Different providers or APIs may support different parameters, but 
 most will support `temperature`, `max_tokens` and `top_p` 
