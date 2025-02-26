@@ -57,6 +57,12 @@ most will support `temperature`, `max_tokens` and `top_p`
 IMPORTANT: the raw configuration as shown in the example above needs to get processed by the function `llms_wrapper.config.update_llm_config` 
 in order to perform all the necessary substitutions!
 
+#### Other top-leve config entries
+
+Currently the following other top level configuration fields are recognized:
+
+* `use_phoenix`: if present, should be the URL of a local phoenix endpoint or a list containing the endpoint URL and the project name
+
 ## Configuration files
 
 The configuration as described above can be created programmatically or read in from some config file. 
